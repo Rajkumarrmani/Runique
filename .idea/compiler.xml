@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="CompilerConfiguration">
-    <bytecodeTargetLevel target="21" />
+    <bytecodeTargetLevel target="11">
+      <module name="My_Application.app" target="21" />
+      <module name="My_Application.auth.data" target="21" />
+      <module name="My_Application.auth.presentation" target="21" />
+      <module name="My_Application.core.data" target="21" />
+      <module name="My_Application.core.database" target="21" />
+      <module name="My_Application.core.presentation.designsystem" target="21" />
+      <module name="My_Application.core.presentation.ui" target="21" />
+      <module name="My_Application.run.data" target="21" />
+      <module name="My_Application.run.location" target="21" />
+      <module name="My_Application.run.network" target="21" />
+      <module name="My_Application.run.presenatation" target="21" />
+    </bytecodeTargetLevel>
   </component>
 </project>
