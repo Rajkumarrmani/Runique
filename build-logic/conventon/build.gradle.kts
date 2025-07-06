@@ -36,6 +36,12 @@ gradlePlugin {
             implementationClass = "AndroidFeatureUiConventionPlugin"
         } // id is past on the libs.version file
 
+        register("androidRoom") {
+            id = "runique.android.room"
+            implementationClass = "AndroidRoomConventionPlugin"
+        } // id is past on the libs.version file
+
+
 
     }
 }
