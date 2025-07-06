@@ -47,6 +47,11 @@ gradlePlugin {
             implementationClass = "JvmLibraryConventionPlugin"
         } // id is past on the libs.version file
 
+        register("jvmKtor") {
+            id = "runique.jvm.ktor"
+            implementationClass = "JvmKtorConventionPlugin"
+        } // add it on libd then sync it and then apply in plugin
+
 
 
 

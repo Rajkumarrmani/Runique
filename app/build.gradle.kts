@@ -1,6 +1,7 @@
 plugins {
-    alias(libs.plugins.runique.android.application.compose)
     alias(libs.plugins.mapsplatform.secrets.plugin)
+    alias(libs.plugins.runique.android.application.compose)
+    alias(libs.plugins.runique.jvm.ktor)
     /*alias(libs.plugins.android.application)
     alias(libs.plugins.jetbrainsKotlinAndroid)*/
 //    alias(libs.plugins.compose.compiler)
