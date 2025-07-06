@@ -16,7 +16,6 @@ core = "1.10.3"
 playCore = "1.10.3"
 coreSplashscreen = "1.0.1"
 coilCompose = "2.6.0"
-composeCompiler = "1.5.9"
 desugar_jdk_libs = "2.0.4"
 ktor = "2.3.8"
 ktorClientLogging = "2.3.8"
@@ -26,7 +25,7 @@ materialIconsExtended = "1.6.3"
 navigationCompose = "2.7.7"
 securityCryptoKtx = "1.1.0-alpha06"
 timber = "5.0.1"
-ksp = "1.9.22-1.0.17"
+ksp = "2.0.0-1.0.22"
 room = "2.6.1"
 org-jetbrains-kotlin-jvm = "1.9.22"
 maps = "4.3.3"
@@ -131,4 +130,23 @@ mapsplatform-secrets-plugin = { id = "com.google.android.libraries.mapsplatform.
 
 runique-android-application = { id = "runique.android.application", version = "unspecified"}
 runique-android-application-compose = { id = "runique.android.application.compose", version = "unspecified"}
+runique-android-library = { id = "runique.android.library", version = "unspecified"}
+runique-android-library-compose = { id = "runique.android.library.compose", version = "unspecified"}
+runique-android-feature-ui = { id = "runique.android.feature.ui", version = "unspecified"}
 
+[bundles]
+compose = [
+    "androidx-activity-compose",
+    "androidx-lifecycle-runtime-compose",
+    "androidx-lifecycle-viewmodel-compose",
+    "androidx-compose-material-three",
+    "androidx-compose-ui",
+    "androidx-compose-ui-graphics",
+    "androidx-compose-ui-tooling-preview",
+]
+compose-debug = [
+    "androidx-compose-ui-tooling",
+    "androidx-compose-ui-test-manifest",
+]
+koin = ["koin-core", "koin-android", "koin-android-workmanager"]
+koin-compose = ["koin-core", "koin-android", "koin-android-workmanager", "koin-androidx-compose"]

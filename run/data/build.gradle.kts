@@ -1,11 +1,12 @@
 plugins {
-    alias(libs.plugins.android.library)
-    alias(libs.plugins.jetbrainsKotlinAndroid)
+    /*alias(libs.plugins.android.library)
+    alias(libs.plugins.jetbrainsKotlinAndroid)*/
+    alias(libs.plugins.runique.android.library)
 }
 
 android {
     namespace = "com.rk.run.data"
-    compileSdk = 35
+/*    compileSdk = 35
 
     defaultConfig {
         minSdk = 26
@@ -29,7 +30,7 @@ android {
     }
     kotlinOptions {
         jvmTarget = "11"
-    }
+    }*/
 }
 
 dependencies {

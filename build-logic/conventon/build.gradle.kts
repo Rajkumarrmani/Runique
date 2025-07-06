@@ -21,5 +21,21 @@ gradlePlugin {
             id = "runique.android.application.compose"
             implementationClass = "AndroidApplicationComposeConventionPlugin"
         }
+        register("androidLibrary") {
+            id = "runique.android.library"
+            implementationClass = "AndroidLibraryConventionPlugin"
+        }
+
+        register("androidLibraryCompose") {
+            id = "runique.android.library.compose"
+            implementationClass = "AndroidLibraryComposeConventionPlugin"
+        } // id is past on the libs.version file
+
+        register("androidFeatureUi") {
+            id = "runique.android.feature.ui"
+            implementationClass = "AndroidFeatureUiConventionPlugin"
+        } // id is past on the libs.version file
+
+
     }
 }
