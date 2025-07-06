@@ -42,6 +42,13 @@ gradlePlugin {
         } // id is past on the libs.version file
 
 
+        register("jvmLibrary") {
+            id = "runique.jvm.library"
+            implementationClass = "JvmLibraryConventionPlugin"
+        } // id is past on the libs.version file
+
+
+
 
     }
 }
