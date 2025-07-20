@@ -12,7 +12,7 @@ import androidx.core.view.WindowCompat
 val DarkColorScheme = darkColorScheme(
     primary = RuniqueGreen,
     background = RuniqueBlack,
-    surface = RuniqueGray, // Background of the dialog etc
+    surface = RuniqueDarkGray, // Background of the dialog etc
     secondary = RuniqueWhite,
     tertiary = RuniqueWhite,
 
@@ -21,6 +21,7 @@ val DarkColorScheme = darkColorScheme(
     onBackground = RuniqueWhite,
     onSurface = RuniqueWhite,
     onSurfaceVariant = RuniqueGray,
+    error = RuniqueDarkRed
 )
 
 
@@ -40,6 +41,7 @@ fun MyApplicationTheme(
 
     MaterialTheme(
         colorScheme = colorScheme,
+        typography = Typography,
         content = content
     )
 }
